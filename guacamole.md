@@ -4,4 +4,5 @@
 * lime
 * salt
 ## Instructions
-* Peel the avocados.
+<<<<<<< HEAD
+* Peel the avocados and put them in a bowl.
